@@ -1,5 +1,5 @@
 # MiniLauncher-.-Minecraft-Launcher
-Simple and fast minecraft launcher with a clean ONLY UKRAINIAN interface
+Simple and fast minecraft launcher with a clean Ukrainian interface ( it’s only in version 1.0 , in other versions there will be more languages )
 
 MiniLauncher 🇺🇦
 A simple, lightweight, and fast Minecraft launcher with a clean Ukrainian-language interface. Built for players who want a quick, no-bloat way to launch the game without unnecessary background processes.
